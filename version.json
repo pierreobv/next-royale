@@ -1,7 +1,8 @@
 {
-  "version": "0.9.1",
-  "name": "M9.1 Play Anywhere",
-  "released": "2026-10-05",
+  "version": "1.1.5",
+  "name": "NEXT Royale",
+  "commit": "2013ed0bc1f4d9e431f6dc749189107a6ebe853c",
+  "released": "2026-12-24",
   "page": "https://pierreobv.github.io/next-royale/",
-  "play": "https://pierreobv.github.io/next-royale/play/"
+  "play": "https://pierreobv.github.io/next-royale/"
 }
