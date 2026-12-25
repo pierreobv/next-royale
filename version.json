@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "name": "NEXT Royale",
-  "commit": "9ae92a54560d52f57fb4c939da3c13e39eab52a4",
-  "released": "2026-12-24",
+  "commit": "17a03446d8125949b441de03806515f252b2b3f9",
+  "released": "2026-12-25",
   "page": "https://pierreobv.github.io/next-royale/",
   "play": "https://pierreobv.github.io/next-royale/"
 }
