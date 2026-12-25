@@ -1,6 +1,6 @@
 # NEXT Royale
 
-16 delegates, 16 rounds, one crown. A party game inside the MCC in Valletta. Free, in your browser.
+16 delegates, 17 rounds, one crown. A party game inside the MCC in Valletta. Free, in your browser.
 
 https://pierreobv.github.io/next-royale/
 
